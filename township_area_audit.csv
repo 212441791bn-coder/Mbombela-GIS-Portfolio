@@ -1,0 +1,8 @@
+stand_no,land_use_zone,topology_status,area_sqm,area_ha
+Stand 101,RESIDENTIAL_1,Valid,600.0,0.06
+Stand 102,RESIDENTIAL_1,Valid,600.0,0.06
+Stand 103,RESIDENTIAL_1,Valid,600.0,0.06
+Stand 104,RESIDENTIAL_1,Repaired (Self-Intersection Fixed),300.0,0.03
+Stand 105,PUBLIC_OPEN_SPACE,Valid,1000.0,0.1
+Stand 106,BUSINESS_1,Valid,1000.0,0.1
+Stand 107,ROAD_RESERVE,Valid,960.0,0.096
